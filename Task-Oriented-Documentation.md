@@ -1,5 +1,45 @@
 # Task Oriented Documentation
 
+Table of Content
+1. [Cara Membuat Chat Generator](#cara-membuat-chat-generator)
+2. [Cara membuat Chatbox Plugin Wato](#cara-membuat-chatbox-plugin-wato)
+3. [Cara mengaplikasikan Chatbox Plugin ke halaman Website](#cara-mengaplikasikan-chatbox-plugin-ke-halaman-website)
+4. [Cara Menggunakan URL Shortener](#cara-menggunakan-url-shortener)
+
+## Cara Membuat Chat Generator 
+
+Fitur Chat Generator dapat digunakan untuk mengirim pesan tanpa harus menyimpan kontak dan dapat digunakan untuk mengenerate Link whatsapp dengan mudah
+
+Tahapan berikut adalah cara membuat Chat Generator
+
+1.  Buka aplikasi browser pada komputer anda
+
+2.  Masukan alamat sebagai berikut : [https://www.wato.xyz/](https://www.wato.xyz/)
+
+3.  Tunggu beberapa saat sampai muncul tampilan pada browser anda
+
+4.  Pilih/Klik tombol **I'M DIGITAL MARKETER**
+
+5.  Pada Isian **WA To Country Code \*** silahkan pilih berdasarkan Kode negara anda
+
+6.  Pada Isian **WA To Number \*** silahkan isikan dengan Nomor whatsapp yang dituju
+
+7.  Pada Isian **WA To Header Text \*** Silahkan isikan dengan salam pembuka pesan
+
+8.  Pada Isian **WA To Body Message \*** Silahkan isikan dengan Keterangan/Informasi yang akan ada sampaikan
+
+9.  Pada Isian **WA To Footer Text \*** Silahkan isikan dengan salam penutup pesan
+
+10. Pada Isian "Web Url / E-mail \(if any\)" silahkan isikan dengan alamat web/email anda namun ini bersifat optional
+
+11. Setelah Form terisi silahkan klik tombol " Generate Code " 
+
+![](https://github.com/yufaza/wato/blob/main/Wato.png)
+
+contoh Gambar 11.1 Screenshoot Generate Code
+
+
+
 ## Cara membuat Chatbox Plugin Wato
 
 Chatbox plugin adalah tools yang dapat digunakan untuk menambahkan chatbox di laman website yang nantinya dapat digunakan untuk pengunjung mengirimkan pesan whatsapp ke pemilik website
@@ -31,7 +71,7 @@ Berikut merupakan langkah untuk membuat chatbox plugin pada website wato.xyz
 
 Setelah selesai akan muncul kode html untuk dimasukkan ke halaman website![](https://github.com/yufaza/wato/blob/main/RESULT1.png?raw=true)
 
-Gammbar 1. Hasil generate code
+Gammbar 2. Hasil generate code
 
 ## Cara mengaplikasikan Chatbox Plugin ke halaman Website
 
@@ -43,7 +83,7 @@ Berikut merupakan langkah untuk mengaplikasikan Chatbox Plugin ke Website
 
 1.  Buka file halaman HTML website
 
-2.  Copy kode dari halaman [wato](#cara-membuat-chatbox-plugin-wato), kemudian paste ke file index tepat diatas element </body\>
+2.  Copy kode dari halaman [wato](#cara-membuat-chatbox-plugin-wato), kemudian paste ke file index tepat diatas element `</body\>`
 
 3.  Simpan perubahan pada file tersebut
 
@@ -52,7 +92,31 @@ Halaman website sudah memiliki Chatbox
 
 ![](https://github.com/yufaza/wato/blob/main/RESULT2.png?raw=true)
 
-Gambar 2. Hasil pengaplikasian chatbox plugin
+Gambar 3. Hasil pengaplikasian chatbox plugin
+
+## Cara Menggunakan URL Shortener
+
+URL Shortener adalah fitur untuk bisa memperpendek atau mengubah URL web / alamat web menjadi lebih mudah dibaca dan diingat
+
+Sebelum anda memanfaatkan fitur URL shortener, pastikan anda sudah memiliki URL yang ingin diperpendek
+
+Tahapan berikut adalah cara penggunaan URL shortener untuk memperpendek URL agar lebih pendek dan mudah diingat
+
+1.  Masukkan URL yang ingin diperpendek. Contoh: https://myapps.aio.co.id/iniadalahcontohurl/![](https://raw.githubusercontent.com/yufaza/wato/main/wato_url_shortener_step1.jpg)
+
+2.  Masukkan *custom* URL yang anda inginkan, anda bisa memasukkan URL yang pendek dan mudah untuk diingat. Contoh: MeetingProject![](https://raw.githubusercontent.com/yufaza/wato/main/wato_url_shortener_step2.jpg)
+
+3.  Masukkan *captcha* / kode unik yang tampil. Contoh: 372048![](https://raw.githubusercontent.com/yufaza/wato/main/wato_url_shortener_step3.jpg)
+
+4.  Klik tombol '*Create URL Shortener*'![](https://raw.githubusercontent.com/yufaza/wato/main/wato_url_shortener_step4.png)
+
+
+Hasil URL Shortener tampil![](https://raw.githubusercontent.com/yufaza/wato/main/wato_url_shortener.jpg)
+
+Pak San2 ingin mengupdate bio untuk alamat Web nya di instagram, namun karena alamat webnya terlalu panjang untuk ditampilkan di bio, Pak San2 ingin memperpendek alamat tersebut sehingga lebih mudah untuk diingat dan lebih pendek
+
+
+
 
 
 
