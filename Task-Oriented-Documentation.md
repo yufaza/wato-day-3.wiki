@@ -36,7 +36,7 @@ Tahapan berikut adalah cara membuat Chat Generator
 
 ![](https://github.com/yufaza/wato/blob/main/Wato.png)
 
-contoh Gambar 11.1 Screenshoot Generate Code
+Gambar 1. Screenshoot Generate Code
 
 
 
@@ -102,18 +102,37 @@ Sebelum anda memanfaatkan fitur URL shortener, pastikan anda sudah memiliki URL 
 
 Tahapan berikut adalah cara penggunaan URL shortener untuk memperpendek URL agar lebih pendek dan mudah diingat
 
-1.  Masukkan URL yang ingin diperpendek. Contoh: https://myapps.aio.co.id/iniadalahcontohurl/![](https://raw.githubusercontent.com/yufaza/wato/main/wato_url_shortener_step1.jpg)
+1.  Masukkan URL yang ingin diperpendek. Contoh: https://myapps.aio.co.id/iniadalahcontohurl/
+![](https://raw.githubusercontent.com/yufaza/wato/main/wato_url_shortener_step1.jpg)
 
-2.  Masukkan *custom* URL yang anda inginkan, anda bisa memasukkan URL yang pendek dan mudah untuk diingat. Contoh: MeetingProject![](https://raw.githubusercontent.com/yufaza/wato/main/wato_url_shortener_step2.jpg)
+Gambar 4. Kolom URL yang ingin diperpendek
 
-3.  Masukkan *captcha* / kode unik yang tampil. Contoh: 372048![](https://raw.githubusercontent.com/yufaza/wato/main/wato_url_shortener_step3.jpg)
+2.  Masukkan *custom* URL yang anda inginkan, anda bisa memasukkan URL yang pendek dan mudah untuk diingat. Contoh: MeetingProject
 
-4.  Klik tombol '*Create URL Shortener*'![](https://raw.githubusercontent.com/yufaza/wato/main/wato_url_shortener_step4.png)
+![](https://raw.githubusercontent.com/yufaza/wato/main/wato_url_shortener_step2.jpg)
+
+Gambar 5. Kolom URL pendek yang diinginkan
+
+3.  Masukkan *captcha* / kode unik yang tampil. Contoh: 372048 
+
+![](https://raw.githubusercontent.com/yufaza/wato/main/wato_url_shortener_step3.jpg)
+
+Gambar 6.  Captcha
+
+4.  Klik tombol '*Create URL Shortener*'
+
+![](https://raw.githubusercontent.com/yufaza/wato/main/wato_url_shortener_step4.png)
+
+Gambar 7. Tombol Create URL Shortener
 
 
-Hasil URL Shortener tampil![](https://raw.githubusercontent.com/yufaza/wato/main/wato_url_shortener.jpg)
+Hasil URL Shortener tampil
 
-Pak San2 ingin mengupdate bio untuk alamat Web nya di instagram, namun karena alamat webnya terlalu panjang untuk ditampilkan di bio, Pak San2 ingin memperpendek alamat tersebut sehingga lebih mudah untuk diingat dan lebih pendek
+![](https://raw.githubusercontent.com/yufaza/wato/main/wato_url_shortener.jpg)
+
+Gambar 8. Hasil URL Shortener
+
+Pak Sansan ingin mengupdate bio untuk alamat Web nya di instagram, namun karena alamat webnya terlalu panjang untuk ditampilkan di bio, Pak San2 ingin memperpendek alamat tersebut sehingga lebih mudah untuk diingat dan lebih pendek
 
 
 
